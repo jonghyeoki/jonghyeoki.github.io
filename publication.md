@@ -21,6 +21,8 @@ I can also be found on [Google Scholar](https://scholar.google.com/citations?use
 
 ### Conference Papers
 
+- J. Lee\*, **J. Lee**\*, and Y. Xie, "Conformal Prediction for Time Series with Deep Sequence Models," arXiv preprint, 2026. [arXiv:2610.02357](http://arxiv.org/abs/2610.02357) (Accepted to ICLR 2027)
+
 - L. Zhu, **J. Lee**, and Y. Xie, "Beyond Maximum Likelihood: Variational Inequality Estimation for Generalized Linear Models," arXiv preprint, 2025. [arXiv:2511.03087](http://arxiv.org/abs/2511.03087) (Accepted to NeurIPS 2026)
 
 - **J. Lee**, C. Xu, and Y. Xie, “Kernel-based Optimally Weighted Conformal Time-Series Prediction,” In Proc. of 2025 ICLR, 2025. [link](https://openreview.net/forum?id=oP7arLOWix)
@@ -28,5 +30,3 @@ I can also be found on [Google Scholar](https://scholar.google.com/citations?use
 ### Preprints
 
 - **J. Lee**, Y. Xie, "Quickest Change-point Detection in Generalized Linear Models with Variational Estimation," arXiv preprint, 2026. [arXiv:2610.16616](https://arxiv.org/abs/2610.16616)
-
-- J. Lee\*, **J. Lee**\*, and Y. Xie, "Conformal Prediction for Time Series with Deep Sequence Models," arXiv preprint, 2026. [arXiv:2610.02357](http://arxiv.org/abs/2610.02357)
