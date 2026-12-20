@@ -18,6 +18,8 @@ Prior to Georgia Tech, I received my B.S. in Statistics and Mathematical Science
 
 ## News
 
+{% comment %}Add new items at the top, using one Markdown bullet per announcement.{% endcomment %}
+{% capture news %}
 - **Dec. 2026** — Our paper “[Conformal Prediction for Time Series with Deep Sequence Models](https://arxiv.org/abs/2610.02357)” was accepted at **ICLR 2027**!
 
 - **Dec. 2026** — I presented our paper “[Beyond Maximum Likelihood: Variational Inequality Estimation for Generalized Linear Models](https://arxiv.org/abs/2511.03087)” at **NeurIPS 2026**.
@@ -35,6 +37,36 @@ Prior to Georgia Tech, I received my B.S. in Statistics and Mathematical Science
 - **May 2026** — I gave an invited talk titled “Conformal Prediction for Time Series via Kernel-Based Optimal Weighting” at the **ASA/IMS Spring Research Conference (SRC)** and received a Student Travel Award.
 
 - **Mar. 2026** — I gave an invited talk titled “Beyond Maximum Likelihood: Variational Inequality Estimation for Generalized Linear Models” at the **INFORMS Optimization Society Conference**.
+{% endcapture %}
+
+{% assign news_limit = 5 %}
+{% capture news_bullet %}
+- {% endcapture %}
+{% assign items = news | strip | split: news_bullet %}
+
+{{ items | slice: 0, news_limit | join: news_bullet }}
+
+{% if items.size > news_limit %}
+<style>
+  .older-news > summary {
+    display: list-item;
+    width: fit-content;
+    padding: 0.4rem 0;
+    color: #006ca5;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .older-news > summary:hover,
+  .older-news > summary:focus-visible { text-decoration: underline; }
+  .older-news[open] .show-older,
+  .older-news:not([open]) .hide-older { display: none; }
+</style>
+
+<details class="older-news" markdown="0">
+<summary><span class="show-older">Show older news</span><span class="hide-older">Hide older news</span></summary>
+{{ items | slice: news_limit, items.size | join: news_bullet | prepend: "- " | markdownify }}
+</details>
+{% endif %}
 
 ## Contact
 
