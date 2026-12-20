@@ -13,7 +13,7 @@ I can also be found on [Google Scholar](https://scholar.google.com/citations?use
 
 ### Journal Papers
 
-- **J. Lee**, Y. Xie, Y. Park, J. Hindes, I. Schwartz, and C. Priebe, "Multi-rank Subspace Change-point Detection with Application in Monitoring Robotic Swarms," _Sequential Analysis_, advance online publication, pp. 1–37, 2026. [Paper](https://www.tandfonline.com/doi/full/10.1080/07474946.2026.2725684) · [Videos](https://github.com/jonghyeoki/Swarm_movement_videos)
+- **J. Lee**, Y. Xie, Y. Park, J. Hindes, I. Schwartz, and C. Priebe, "Multi-rank Subspace Change-point Detection with Application in Monitoring Robotic Swarms," _Sequential Analysis_, advance online publication, pp. 1–37, 2026. [Paper](https://www.tandfonline.com/doi/full/10.1080/07474946.2026.2725684)
 
 - M. Kim\*, **J. Lee**\*, S. W. Kwak, and S. Jung, "Differentially Private Multivariate Statistics with an Application to Contingency Table Analysis," _Electronic Journal of Statistics_, 19(1): 1507-1569, 2025. [Paper](https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-19/issue-1/Differentially-private-multivariate-statistics-with-an-application-to-contingency-table/10.1214/25-EJS2368.full)
 
