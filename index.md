@@ -22,7 +22,7 @@ Prior to Georgia Tech, I received my B.S. in Statistics and Mathematical Science
 
 - **Dec. 2026** — Our paper “[Conformal Prediction for Time Series with Deep Sequence Models](https://arxiv.org/abs/2610.02357)” was accepted at **ICLR 2027**!
 
-- **Dec. 2026** — I presented our paper “[Beyond Maximum Likelihood: Variational Inequality Estimation for Generalized Linear Models](https://arxiv.org/abs/2511.03087)” at **NeurIPS 2026**. [Code](https://github.com/jonghyeoki/vi-glm-estimation)
+- **Dec. 2026** — I presented our paper “[Beyond Maximum Likelihood: Variational Inequality Estimation for Generalized Linear Models](https://arxiv.org/abs/2511.03087)” at **NeurIPS 2026**.
 
 - **Oct. 2026** — I gave an invited talk titled “Conformal Prediction for Time Series: From Kernel Weighting to Deep Sequence Models” at the [Georgia Tech CSIP Seminar](https://csip.ece.gatech.edu/fall-2026/jonghyeok-lee/).
 
