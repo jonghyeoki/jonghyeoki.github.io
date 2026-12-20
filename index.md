@@ -14,6 +14,8 @@ I am a Ph.D. student in Operations Research in the H. Milton Stewart School of I
 Prior to Georgia Tech, I received my B.S. in Statistics and Mathematical Sciences from Seoul National University.
 
 
+## News
+
 ## Contact
 
 ```
